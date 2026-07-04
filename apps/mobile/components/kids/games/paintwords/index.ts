@@ -1,0 +1,1 @@
+export { PaintWordsScreen } from './PaintWordsScreen';

@@ -1,0 +1,1 @@
+export { KidsHomeDashboard } from './KidsHomeDashboard';

@@ -1,0 +1,9 @@
+export { KidsProfileScreen } from './KidsProfileScreen';
+export { KidsProfileBackground } from './KidsProfileBackground';
+export { KidsProfileHeader } from './KidsProfileHeader';
+export { KidsProfileProgress } from './KidsProfileProgress';
+export { KidsProfileBadges } from './KidsProfileBadges';
+export { KidsProfileWorldTimeline } from './KidsProfileWorldTimeline';
+export { KidsProfileVoiceHistory } from './KidsProfileVoiceHistory';
+export { KidsProfileMascotPreview } from './KidsProfileMascotPreview';
+export { KidsProfileSettings } from './KidsProfileSettings';

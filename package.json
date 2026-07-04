@@ -1,0 +1,22 @@
+{
+  "name": "logora",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "mobile": "cd apps/mobile && npx expo start",
+    "web": "cd apps/web && npm run dev",
+    "build:web": "cd apps/web && npm run build",
+    "db:migrate": "supabase db push",
+    "db:reset": "supabase db reset",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

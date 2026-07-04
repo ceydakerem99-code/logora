@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Logora",
+    "slug": "logora",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "logora",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/app-icon.png",
+    "splash": {
+      "image": "./assets/splash-logo.png",
+      "backgroundColor": "#7C3AED",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.logora.app",
+      "appleTeamId": "4668WQD3X4",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Logora ses egzersizleri için mikrofon erişimine ihtiyaç duyar.",
+        "NSLocalNetworkUsageDescription": "Logora geliştirme sunucusuna bağlanmak için yerel ağ erişimine ihtiyaç duyar.",
+        "NSBonjourServices": ["_expo._tcp"],
+        "DEV_CLIENT_TRY_TO_LAUNCH_LAST_BUNDLE": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#7C3AED"
+      },
+      "package": "com.logora.app",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-logo.png",
+          "backgroundColor": "#7C3AED",
+          "imageWidth": 220,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Logora ses egzersizleri için mikrofon erişimine ihtiyaç duyar."
+        }
+      ]
+    ]
+  }
+}

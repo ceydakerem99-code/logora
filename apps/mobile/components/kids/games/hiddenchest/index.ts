@@ -1,0 +1,1 @@
+export { HiddenChestScreen } from './HiddenChestScreen';

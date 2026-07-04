@@ -1,0 +1,1 @@
+export { WordBridgeScreen } from './WordBridgeScreen';
